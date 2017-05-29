@@ -1,4 +1,3 @@
-# Wiki
 Welcome to the **javascript-obfuscator** wiki!
 
 ### Installation and enviroment support
